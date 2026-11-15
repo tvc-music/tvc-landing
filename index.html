@@ -427,7 +427,7 @@
   .work-divider { animation-delay: 0.3s; }
   .work-grid {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: minmax(0, 1fr);
     gap: 8px;
     margin-bottom: 26px;
   }
@@ -898,21 +898,6 @@
         </div>
       </div>
 
-      <div class="work-card">
-        <div class="work-accent"></div>
-        <div class="work-body">
-          <div class="work-main">
-            <div class="work-tag">Bookings</div>
-            <div class="work-name">Drums, Keys & Compositions</div>
-            <div class="work-desc">Drums, solo performances, recording sessions, and events. Tell me the date and the place, and I will send you a quote.</div>
-            <a class="work-btn" href="https://docs.google.com/forms/d/e/1FAIpQLSeOxvDJi858ZM-1auaN66w2_c7AyyMftSQiDhVjolJoNXX_Gg/viewform" target="_blank" rel="noopener" data-open-modal="hire-dialog" aria-haspopup="dialog">Get in touch</a>
-          </div>
-          <div class="work-sub">
-            <div class="work-sub-text">Weddings, private events, corporate events, venues, and sessions.</div>
-          </div>
-        </div>
-      </div>
-
     </div>
 
     <!-- Where to go -->
@@ -998,20 +983,6 @@
   </script>
 
  
-<dialog class="modal" id="hire-dialog" aria-labelledby="hire-dialog-title">
-  <div class="modal-header">
-    <div>
-      <div class="modal-tag">Bookings</div>
-      <div class="modal-title" id="hire-dialog-title">Hire me to play</div>
-      <div class="modal-desc">Weddings, private events, corporate events, venues, and recording sessions.</div>
-    </div>
-    <button type="button" class="modal-close" data-close-modal aria-label="Close"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M1 1l12 12M13 1L1 13"></path></svg></button>
-  </div>
-  <div class="modal-frame">
-    <iframe data-src="https://docs.google.com/forms/d/e/1FAIpQLSeOxvDJi858ZM-1auaN66w2_c7AyyMftSQiDhVjolJoNXX_Gg/viewform?embedded=true" title="Hire Timothy Van Cleave inquiry form"></iframe>
-  </div>
-</dialog>
-
 <dialog class="modal" id="lesson-dialog" aria-labelledby="lesson-dialog-title">
   <div class="modal-header">
     <div>

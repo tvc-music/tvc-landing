@@ -555,6 +555,7 @@
     overflow: hidden;
   }
   .modal[open] { display: flex; flex-direction: column; }
+  .modal:not([open]) { display: none; }
   .modal::backdrop { background: rgba(11,10,7,0.88); }
   .modal-header {
     display: flex;

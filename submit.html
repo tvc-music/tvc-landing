@@ -255,8 +255,15 @@
     </div>
     <div class="field">
       <label class="title" for="song-link">Link to the song</label>
-      <input type="url" id="song-link" name="song-link" autocomplete="off" required>
-      <p class="hint">Paste the full address, starting with https://</p>
+      <input type="url" id="song-link" name="song-link" autocomplete="off" required
+             pattern="https?://([A-Za-z0-9\-]+\.)*(bandcamp\.com|youtube\.com|youtu\.be|subvert\.fm)(/.*)?"
+             title="Use a link from Subvert, Bandcamp, or YouTube.">
+      <p class="hint"><strong>Links from Subvert, Bandcamp, or YouTube only.</strong> Spotify, Apple Music and all other services are not accepted. Paste the full address, starting with https://</p>
+    </div>
+    <div class="field">
+      <label class="title" for="artist-website">Your website (optional)</label>
+      <input type="text" inputmode="url" id="artist-website" name="artist-website" autocomplete="url">
+      <p class="hint">Your own site or music page, like music.timothyvancleave.com. This is just so I can find out more about you. Your song still needs a Subvert, Bandcamp, or YouTube link above.</p>
     </div>
 
     <fieldset class="field">
@@ -304,5 +311,18 @@
   </div>
   <span>timothyvancleave.com</span>
 </footer>
+<script>
+  // Show a plain message when the link is from an unaccepted service.
+  (function () {
+    var link = document.getElementById('song-link');
+    if (!link) return;
+    link.addEventListener('input', function () {
+      link.setCustomValidity('');
+      if (link.validity.patternMismatch) {
+        link.setCustomValidity('Please use a link from Subvert, Bandcamp, or YouTube. Spotify, Apple Music and other services are not accepted.');
+      }
+    });
+  })();
+</script>
 </body>
 </html>
